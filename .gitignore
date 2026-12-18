@@ -1,0 +1,15 @@
+# Nix build outputs
+result
+result-*
+.direnv/
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+
+# Secrets / local
+.env
+*.local
