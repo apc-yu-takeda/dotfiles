@@ -1,6 +1,6 @@
 # dotfiles
 
-Nix flake + Home Manager による開発環境。Neovim / LazyGit / fzf / zoxide / ghq。
+Nix flake + Home Manager による開発環境。Neovim / LazyGit / fzf / zoxide / ghq / starship。
 
 ## セットアップ
 
@@ -17,8 +17,8 @@ nix run home-manager/master -- switch --flake .#yu_takeda -b backup
 ## 構成
 
 - `flake.nix` / `home.nix` — エントリポイント
-- `modules/` — neovim, git(lazygit/gh/ghq), shell(fzf/zoxide)
-- `config/nvim/` — Neovim 設定(`~/.config/nvim` にリンク)
+- `modules/` — neovim, git(lazygit/gh/ghq), shell(fzf/zoxide/starship), dev(go/python/uv/bun)
+- `config/nvim/` — LazyVim 設定(`~/.config/nvim` にリンク。clone 先は `~/dotfiles` 前提)
 
 ## 使い方
 

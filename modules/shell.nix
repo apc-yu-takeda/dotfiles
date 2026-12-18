@@ -24,6 +24,15 @@
     fileWidgetCommand = "fd --type f --hidden --exclude .git";
   };
 
+  programs.starship = {
+    enable = true;
+    enableBashIntegration = true;
+    # Tokyo Night プリセット(`starship preset tokyo-night`)。Nerd Font が必要
+    settings = builtins.fromTOML (builtins.readFile ../config/starship.toml) // {
+      command_timeout = 500;
+    };
+  };
+
   programs.zoxide = {
     enable = true;
     enableBashIntegration = true;

@@ -18,6 +18,7 @@
     ./modules/neovim.nix
     ./modules/git.nix
     ./modules/shell.nix
+    ./modules/dev.nix
   ];
 
   programs.home-manager.enable = true;

@@ -1,0 +1,1 @@
+-- LazyVim 標準の <leader>gg (lazygit) をそのまま使う
